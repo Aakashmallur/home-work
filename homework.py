@@ -1,0 +1,11 @@
+import cv2
+image2=cv2.imread("lesson 2/homework2.jpg")
+image2=cv2.resize(image2,(384,680))
+image1=cv2.imread("lesson 2/homework.jpg")
+ADD=cv2.addWeighted(image1,1,image2,1,0)
+cv2.imshow("homework",image2)
+cv2.waitKey(0)
+cv2.imshow("homework2",image1)
+cv2.waitKey(0)
+cv2.imshow("ADD",ADD)
+cv2.waitKey(0)
